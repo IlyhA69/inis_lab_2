@@ -1,0 +1,29 @@
+.header {
+  border-bottom: 1px solid var(--цвет-граница);
+  background: var(--цвет-поверхность);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 14px 24px;
+}
+
+.nav {
+  display: flex;
+  gap: 20px;
+  margin-right: auto;
+}
+
+.nav a {
+  color: var(--цвет-текст-второй);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav a:hover {
+  color: var(--цвет-акцент);
+}

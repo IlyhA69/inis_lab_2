@@ -1,0 +1,41 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 18px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.primary {
+  background: var(--цвет-акцент);
+  color: #fff;
+}
+
+.primary:hover:not(:disabled) {
+  background: var(--цвет-акцент-тёмный);
+}
+
+.ghost {
+  background: transparent;
+  border-color: var(--цвет-граница);
+  color: var(--цвет-текст);
+}
+
+.ghost:hover:not(:disabled) {
+  background: var(--цвет-тег);
+}
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.icon {
+  width: 18px;
+  height: 18px;
+}

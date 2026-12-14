@@ -1,0 +1,37 @@
+.like {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border: 1px solid var(--цвет-граница);
+  border-radius: 999px;
+  background: var(--цвет-поверхность);
+  color: var(--цвет-текст-второй);
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.like:hover {
+  border-color: var(--цвет-акцент);
+  color: var(--цвет-акцент);
+}
+
+.heart {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+
+.liked {
+  border-color: var(--цвет-акцент);
+  background: var(--цвет-акцент-фон);
+  color: var(--цвет-акцент);
+}
+
+.liked .heart {
+  fill: currentColor;
+}

@@ -1,0 +1,37 @@
+.form {
+  display: flex;
+  gap: 12px;
+}
+
+.field {
+  flex: 1;
+}
+
+.input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--цвет-граница);
+  border-radius: var(--радиус);
+  background: var(--цвет-поверхность);
+  color: inherit;
+  font: inherit;
+  resize: vertical;
+}
+
+.input:focus {
+  outline: 2px solid var(--цвет-акцент);
+  outline-offset: 1px;
+  border-color: transparent;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 8px;
+}
+
+.counter {
+  color: var(--цвет-текст-второй);
+  font-size: 13px;
+}

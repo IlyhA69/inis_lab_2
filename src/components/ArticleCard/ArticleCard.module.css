@@ -1,0 +1,89 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--цвет-граница);
+  border-radius: var(--радиус);
+  background: var(--цвет-поверхность);
+  box-shadow: var(--тень);
+}
+
+.image {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+  padding: 16px 18px 0;
+}
+
+.tags {
+  display: flex;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tag {
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--цвет-тег);
+  color: var(--цвет-текст-второй);
+  font-size: 13px;
+}
+
+.title {
+  font-size: 20px;
+}
+
+.preview {
+  margin: 0;
+  color: var(--цвет-текст-второй);
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+  font-size: 14px;
+}
+
+.author {
+  font-weight: 600;
+}
+
+.date {
+  color: var(--цвет-текст-второй);
+}
+
+.date::before {
+  content: '·';
+  margin-right: 8px;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 18px 16px;
+}
+
+.comments {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--цвет-текст-второй);
+  font-size: 14px;
+}
+
+.comments img {
+  width: 18px;
+  opacity: 0.6;
+}
